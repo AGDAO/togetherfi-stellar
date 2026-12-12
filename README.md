@@ -1,8 +1,8 @@
 # TogetherFi: Historical Soroban Contract Record
 
-**Grant outcome: not selected; track closed.** No grant was awarded, so this repository records an unsuccessful application, not an incomplete funded delivery. TogetherFi's founder reports approximately five months of focused application and technical preparation. See [grant track closeout](docs/grant-track-closeout.md) for reviewer feedback, the scope and sequencing mismatch, and the preserved boundaries.
+**Grant outcome: not selected; track closed.** This was TogetherFi's second application. The team reports passing preselection and then receiving a final non-selection. No grant was awarded, so this was not an incomplete funded delivery. TogetherFi reports approximately five months of focused proposal and technical preparation. The closeout records the reviewer feedback, TogetherFi's scope and sequencing concerns, and its decision to focus on a multichain community.
 
-The sections below preserve historical implementation and testnet evidence. They do not claim a Stellar mainnet launch, production readiness, or an independent security audit. Their status descriptions apply to the dates stated in those records, not to an active grant or delivery commitment.
+The sections below preserve historical implementation and testnet evidence. They do not claim a Stellar mainnet launch, production readiness, or an independent security audit. Their status descriptions apply to the dates stated in those records, not to an active grant or delivery commitment. See [grant track closeout](docs/grant-track-closeout.md) for details.
 
 ## Historical testnet record
 
