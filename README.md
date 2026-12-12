@@ -1,8 +1,8 @@
 # TogetherFi: Historical Soroban Contract Record
 
-**Grant outcome: closed.** TogetherFi was not selected for this grant round. The grant-specific development track is closed. Existing source and testnet evidence are retained as historical records; no Stellar mainnet delivery is promised. See [grant track closeout](docs/grant-track-closeout.md) for the decision and preserved boundaries.
+**Grant outcome: not selected; track closed.** No grant was awarded, so this repository records an unsuccessful application, not an incomplete funded delivery. TogetherFi's founder reports approximately five months of focused application and technical preparation. See [grant track closeout](docs/grant-track-closeout.md) for reviewer feedback, the scope and sequencing mismatch, and the preserved boundaries.
 
-The sections below preserve the historical implementation and testnet record. Their status descriptions apply to the dates stated in those records, not to an active grant or delivery commitment.
+The sections below preserve historical implementation and testnet evidence. They do not claim a Stellar mainnet launch, production readiness, or an independent security audit. Their status descriptions apply to the dates stated in those records, not to an active grant or delivery commitment.
 
 ## Historical testnet record
 
