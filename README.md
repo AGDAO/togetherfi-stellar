@@ -1,6 +1,10 @@
-# TogetherFi × Stellar: Soroban Contracts
+# TogetherFi: Historical Soroban Contract Record
 
-## Grant preparation status
+**Grant outcome: closed.** TogetherFi was not selected for this grant round. The grant-specific development track is closed. Existing source and testnet evidence are retained as historical records; no Stellar mainnet delivery is promised. See [grant track closeout](docs/grant-track-closeout.md) for the decision and preserved boundaries.
+
+The sections below preserve the historical implementation and testnet record. Their status descriptions apply to the dates stated in those records, not to an active grant or delivery commitment.
+
+## Historical testnet record
 
 **Current source update:** the first-initialization hardening changes the
 initialization ABI for future deployments. It has **not** been deployed.
