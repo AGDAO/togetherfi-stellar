@@ -1,4 +1,4 @@
-# Stellar grant track closure
+# We Felt Used: Stellar Rejected Our Second Application for Missing the Activity Its Grant Was Meant to Fund
 
 **Status: closed.** TogetherFi was not selected for the current Stellar grant round, and no grant was awarded. This grant-specific development track is closed. No further delivery is planned under this round.
 
@@ -16,13 +16,15 @@ The feedback received by TogetherFi cited three concerns:
 - Repository history: reviewers described the contract work as arriving in a bulk commit and raised concerns about the amount of contract code and copied dependency-patch material.
 - Scope: reviewers said the requested budget focused too heavily on custom escrow development instead of integrations with listed ecosystem partners.
 
-## TogetherFi's response
+## Why TogetherFi Felt Used
 
-TogetherFi sought the grant to bring Stellar payment options to its existing community. The reviewer feedback required existing campaign volume on Stellar or Arbitrum, while the proposed Stellar integration was intended to create the payment path and support that community adoption. TogetherFi considers this a sequencing mismatch between the grant's integration purpose and the traction expectation. The feedback listed reasons for non-selection, but TogetherFi believes it did not resolve how the requested Stellar usage could be established before the funded integration existed.
+This was the second application. TogetherFi reports that it passed preselection before the final rejection. The central problem, from TogetherFi's perspective, was the funding sequence: there was no production Stellar payment path or live Stellar campaign volume, and the proposal sought funding to build and integrate that path for TogetherFi's existing community. Reviewers then cited the absence of live volume on Stellar or Arbitrum to support the proposed target. TogetherFi considers that requirement circular: the Stellar activity was expected before funding, even though the funded work was meant to make that activity possible. This is why TogetherFi regards the rejection as unjustified, not as a failure to deliver an awarded grant.
 
-TogetherFi also reports that it was asked to prepare costly features that were later treated as outside the grant scope and excluded from funding. The final feedback said the budget focused too heavily on custom escrow, but did not account for the preparation work TogetherFi says it had already completed or explain a funded path for that work.
+The founder estimates that roughly $23,000 in deliverables prepared for the first application was treated as already completed and therefore outside the paid grant scope. For the next application, he reports spending approximately five months on additional preparation and work, while covering about $300 per week in tools and operating costs to keep the project moving at a high level. These amounts are founder-reported estimates, not independently audited figures.
 
-The repository-history and partner-integration concerns are recorded as reviewer feedback. The testnet evidence shows that technical preparation took place, while remaining distinct from a production launch. TogetherFi does not claim that the proposal met every selection criterion. The decision not to fund the proposal does not mean a funded implementation failed.
+That sequence left us feeling used. We felt our ideas and substantial work were taken up without fair compensation, then the proposal was discarded for lacking Stellar activity that the requested funding was meant to create. The repository preserves the work and testnet evidence, but that does not compensate the team or provide a viable path to production.
+
+The feedback also cited repository history and partner-integration scope. TogetherFi does not claim that the proposal met every selection criterion. Its objection is that the decision did not explain a feasible way to establish the requested Stellar volume before the funded integration existed, or a funded path for the substantial work already completed.
 
 ## Decision and future direction
 
